@@ -2,3 +2,17 @@ name = "v20251104"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
+
+[vars]
+ADMIN = "Kx7mQ9pR2vN8sT4w"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "2e974475a1b4417891f3840b42b92a64"
+
+
+
+
+
+
+
